@@ -1,0 +1,5 @@
+fixture_type,coeff_per_fixture,unit,applies_to,notes
+toilet,0.08,hours/day,Restrooms,Includes clean + disinfect
+urinal,0.05,hours/day,Restrooms,
+sink,0.04,hours/day,Restrooms,
+dispenser,0.01,hours/day,Restrooms,Paper/soap refill

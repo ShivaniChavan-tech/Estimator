@@ -1,0 +1,21 @@
+task_code,task_name,appa_level,frequency,notes
+DUST,High/low dusting,I,5x/week,
+DUST,High/low dusting,II,3x/week,
+DUST,High/low dusting,III,2x/week,
+DUST,High/low dusting,IV,1x/week,
+TRASH,Trash collection,I,5x/week,Increase on peak days
+TRASH,Trash collection,II,5x/week,
+TRASH,Trash collection,III,3x/week,
+TRASH,Trash collection,IV,2x/week,
+RESTROOM_CLEAN,Restroom cleaning (full),I,2x/day,Includes replenish
+RESTROOM_CLEAN,Restroom cleaning (full),II,1x/day,
+RESTROOM_CLEAN,Restroom cleaning (full),III,3x/week,
+RESTROOM_CLEAN,Restroom cleaning (full),IV,2x/week,
+FLOOR_MOP,Damp mop/hard floors,I,5x/week,
+FLOOR_MOP,Damp mop/hard floors,II,3x/week,
+FLOOR_MOP,Damp mop/hard floors,III,2x/week,
+FLOOR_MOP,Damp mop/hard floors,IV,1x/week,
+VACUUM,Vacuum carpet,I,5x/week,
+VACUUM,Vacuum carpet,II,3x/week,
+VACUUM,Vacuum carpet,III,2x/week,
+VACUUM,Vacuum carpet,IV,1x/week,

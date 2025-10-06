@@ -1,0 +1,13 @@
+building_type,appa_level,region,sf_per_hour,source,effective_date
+HigherEd,I,US_Avg,250,ESFM_placeholder,2024-07-01
+HigherEd,II,US_Avg,350,ESFM_placeholder,2024-07-01
+HigherEd,III,US_Avg,450,ESFM_placeholder,2024-07-01
+HigherEd,IV,US_Avg,550,ESFM_placeholder,2024-07-01
+Office,I,US_Avg,300,ESFM_placeholder,2024-07-01
+Office,II,US_Avg,400,ESFM_placeholder,2024-07-01
+Office,III,US_Avg,500,ESFM_placeholder,2024-07-01
+Office,IV,US_Avg,600,ESFM_placeholder,2024-07-01
+K12,I,US_Avg,230,ESFM_placeholder,2024-07-01
+K12,II,US_Avg,330,ESFM_placeholder,2024-07-01
+K12,III,US_Avg,430,ESFM_placeholder,2024-07-01
+K12,IV,US_Avg,530,ESFM_placeholder,2024-07-01

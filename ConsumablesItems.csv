@@ -1,0 +1,7 @@
+segment,appa_level,component,method,rate,unit,period,priority,notes,effective_date,source
+# Paper products & trash bags — two options (pick one)
+EDU,*,paper_trash,per_sf,0.025,USD_per_SF,monthly,10,"Paper+bags per SF per month",2025-10-03,SME
+EDU,*,paper_trash,per_occupant,4.00,USD_per_occupant,monthly,9,"ALT: Paper+bags per occupant per month",2025-10-03,SME
+
+# Chemicals / PPE / other supplies — per labor hour
+EDU,*,chem_ppe,per_labor_hour,0.50,USD_per_labor_hour,none,10,"Chemicals/PPE per labor hour",2025-10-03,SME

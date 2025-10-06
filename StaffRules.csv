@@ -1,0 +1,4 @@
+rule,building_type,appa_level,param,value,unit,notes,source,effective_date
+day_porter_ratio,Office,*,ksf_per_porter,175,ksf,"~1 per 150-200 kSF",ABM_ClassA_Benchmark,2025-10-03
+min_shift_hours,Office,*,day_porter,4,hours,"Minimum 4 hrs/shift",ABM_ClassA_Benchmark,2025-10-03
+site_min_hours,Office,*,night_min,2,hours,"Night cleaning min charge",ABM_ClassA_Benchmark,2025-10-03

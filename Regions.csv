@@ -1,0 +1,11 @@
+region,region_name,location_factor,source,effective_date
+NewEngland,New England,1.093591048,IFMA_Janitorial(avg=1.97),2025-10-02
+Northeast,Northeast,1.266531027,IFMA_Janitorial(avg=1.97),2025-10-02
+MidAtlantic,Mid-Atlantic,1.236012208,IFMA_Janitorial(avg=1.97),2025-10-02
+Southeast,Southeast,0.910478128,IFMA_Janitorial(avg=1.97),2025-10-02
+Midwest,Midwest,0.864699898,IFMA_Janitorial(avg=1.97),2025-10-02
+NorthCentral,North Central,1.022380468,IFMA_Janitorial(avg=1.97),2025-10-02
+Heartland,Heartland,0.788402848,IFMA_Janitorial(avg=1.97),2025-10-02
+SouthCentral,South Central,0.824008138,IFMA_Janitorial(avg=1.97),2025-10-02
+Mountain,Mountain,0.783316378,IFMA_Janitorial(avg=1.97),2025-10-02
+Pacific,Pacific,1.210579858,IFMA_Janitorial(avg=1.97),2025-10-02

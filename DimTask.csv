@@ -1,0 +1,6 @@
+task_code,task_name,unit_type
+DUST,High/low dusting,per_sf
+TRASH,Trash collection,per_sf
+RESTROOM_CLEAN,Restroom cleaning (full),per_fixture
+FLOOR_MOP,Damp mop/hard floors,per_sf
+VACUUM,Vacuum carpet,per_sf
